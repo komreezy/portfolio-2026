@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import Marquee from "@/components/Marquee";
@@ -7,6 +8,12 @@ import TestimonialsSection from "@/components/TestimonialsSection";
 import BlogPreview from "@/components/BlogPreview";
 import ContactForm from "@/components/ContactForm";
 import TrustBar from "@/components/TrustBar";
+
+export const metadata: Metadata = {
+  other: {
+    "business-profile-verification": "DbOGT0mvFoDbd9lL_pjUUDlWmS2amYwYCspTsi5odOU",
+  },
+};
 
 export default function Home() {
   return (
